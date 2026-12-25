@@ -3,6 +3,7 @@
 Software engineer in Mumbai, currently at ICICI Securities. Mostly building backend services, data pipelines, and applied ML tooling.
 
 #### Selected Projects
+- **[Daunting](https://github.com/sparky1911/daunting)** - SPAM THEM HRs!!!!!!!!!!!!!.
 
 - **[three-minus2](https://github.com/sparky1911/three-minus2)** — Three-stage comment moderation pipeline (wordlist, ONNX classifier, local LLM) with a Go HTTP API and Python gRPC service.
 - **[url-shortner-with-kafka-test](https://github.com/sparky1911/url-shortner-with-kafka-test)** — URL shortener in Go with Base62 encoding, Redis caching, MySQL storage, and Kafka-backed click event processing.
